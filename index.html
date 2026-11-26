@@ -1,0 +1,472 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To My Khadiza | Forever Yours, Rayen</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,500&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --wine: #7c2448;
+    --rose: #c45b7e;
+    --pink: #f4c4d3;
+    --cream: #fff8f2;
+    --text: #633c4b;
+}
+
+body {
+    background: #fff4f2;
+    color: var(--text);
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+.background {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background:
+      radial-gradient(circle at 10% 20%, #ffd9e4 0, transparent 35%),
+      radial-gradient(circle at 90% 80%, #f7d7d9 0, transparent 35%),
+      linear-gradient(145deg, #fff8f1, #ffeaf0);
+}
+
+#particles {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.particle {
+    position: absolute;
+    bottom: -50px;
+    animation: floatUp linear forwards;
+    opacity: .65;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+main {
+    max-width: 780px;
+    margin: auto;
+    padding: 45px 20px 60px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: var(--rose);
+    font-weight: 600;
+}
+
+.top-heart {
+    font-size: 30px;
+    margin: 22px 0;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    50% { transform: scale(1.25); }
+}
+
+.hero-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(65px, 13vw, 110px);
+    color: var(--wine);
+    font-weight: 400;
+    line-height: 1.15;
+}
+
+.hero-sub {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    font-style: italic;
+    letter-spacing: 2px;
+    margin-top: 12px;
+    color: #986477;
+}
+
+.flower {
+    font-size: 28px;
+    margin-top: 30px;
+}
+
+.teddy-scene {
+    font-size: 85px;
+    margin: 15px 0 30px;
+    animation: cuddle 3s ease-in-out infinite;
+}
+
+@keyframes cuddle {
+    0%,100% { transform: translateY(0) rotate(-3deg); }
+    50% { transform: translateY(-12px) rotate(3deg); }
+}
+
+.intro {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    font-style: italic;
+    line-height: 1.9;
+    color: #82546a;
+    margin: 15px auto 35px;
+    max-width: 530px;
+}
+
+.section {
+    background: rgba(255,255,255,.76);
+    border: 1px solid #ffffff;
+    border-radius: 30px;
+    padding: 40px 27px;
+    margin: 30px 0;
+    box-shadow: 0 15px 55px rgba(130,55,83,.09);
+    backdrop-filter: blur(10px);
+}
+
+.section-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 51px;
+    color: var(--wine);
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.letter {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    line-height: 2.15;
+    color: #765464;
+}
+
+.letter strong {
+    color: #b74671;
+    font-weight: 600;
+}
+
+.love-divider {
+    color: #ce7897;
+    font-size: 23px;
+    margin: 28px 0;
+    letter-spacing: 9px;
+}
+
+.envelope-area {
+    margin: 35px auto;
+}
+
+.envelope {
+    font-size: 75px;
+    cursor: pointer;
+    display: inline-block;
+    animation: bounce 2s infinite;
+    filter: drop-shadow(0 8px 8px #b56b8230);
+}
+
+@keyframes bounce {
+    50% { transform: translateY(-12px); }
+}
+
+.tap-text {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--rose);
+    margin-top: 8px;
+}
+
+.hidden-letter {
+    display: none;
+    padding: 25px 20px;
+    background: #fff2f4;
+    border-radius: 20px;
+    margin-top: 25px;
+    animation: reveal .8s ease;
+}
+
+@keyframes reveal {
+    from { opacity: 0; transform: translateY(20px) scale(.95); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.hidden-letter p {
+    font-family: 'Great Vibes', cursive;
+    font-size: 37px;
+    color: var(--wine);
+    line-height: 1.5;
+}
+
+button {
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    border: none;
+}
+
+.love-btn {
+    background: linear-gradient(135deg, #a83261, #d66f94);
+    color: white;
+    padding: 17px 32px;
+    border-radius: 50px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    box-shadow: 0 10px 25px #b33d6b35;
+    transition: .3s;
+    margin-top: 25px;
+}
+
+.love-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 30px #b33d6b50;
+}
+
+.final-message {
+    display: none;
+    margin-top: 30px;
+    animation: reveal .8s ease;
+}
+
+.final-message h2 {
+    font-family: 'Great Vibes', cursive;
+    color: var(--wine);
+    font-size: 58px;
+    font-weight: 400;
+}
+
+.final-message p {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    line-height: 2;
+    margin-top: 15px;
+}
+
+.signature {
+    margin-top: 35px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 48px;
+    color: var(--wine);
+}
+
+.footer {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #ad8292;
+    margin-top: 45px;
+}
+
+.footer span {
+    color: #c84e7d;
+}
+
+@media(max-width:480px) {
+    main { padding: 35px 15px 45px; }
+    .section { padding: 32px 20px; }
+    .letter { font-size: 14px; }
+    .section-title { font-size: 44px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="background"></div>
+<div id="particles"></div>
+
+<main>
+
+    <div class="eyebrow">A LETTER FROM THE HEART</div>
+
+    <div class="top-heart">♡</div>
+
+    <h1 class="hero-title">My Khadiza</h1>
+
+    <p class="hero-sub">You are my today, tomorrow & forever.</p>
+
+    <div class="flower">🌷 ✨ 🌷</div>
+
+    <div class="teddy-scene">🧸💕</div>
+
+    <p class="intro">
+        "Even on the days when I don't get everything right,
+        one thing will always remain true...
+        My heart belongs to you."
+    </p>
+
+    <div class="section">
+
+        <h2 class="section-title">I'm Sorry, My Love</h2>
+
+        <p class="letter">
+            My sweetest <strong>Khadiza</strong>, ❤️
+            <br><br>
+
+            I know you are upset with me, and I know
+            my actions may have hurt your beautiful heart.
+            <br><br>
+
+            If I could go back and change the moment
+            that made you sad, I would do it in a heartbeat.
+            <br><br>
+
+            I never want to be the reason behind your tears.
+            I want to be the reason you smile, the person
+            you can trust, and the shoulder you can always
+            lean on.
+            <br><br>
+
+            I know love is not just about saying
+            "I Love You". It's about understanding,
+            respecting, listening and caring.
+            <br><br>
+
+            I may not be a perfect husband, but I genuinely
+            want to become a better one for you.
+            <br><br>
+
+            Please don't let one bad moment hide all the
+            beautiful moments we have shared.
+            <br><br>
+
+            <strong>You are my favourite person,
+            my biggest blessing and my forever love.</strong>
+        </p>
+
+        <div class="love-divider">♡ ✿ ♡</div>
+
+        <h2 class="section-title">A Little Surprise</h2>
+
+        <p class="letter">
+            I have something hidden for you...
+            Open this little love letter. 💌
+        </p>
+
+        <div class="envelope-area" onclick="openLetter()">
+            <div class="envelope" id="envelope">💌</div>
+            <div class="tap-text">TAP TO OPEN YOUR LETTER</div>
+        </div>
+
+        <div class="hidden-letter" id="hiddenLetter">
+            <p>
+                Dear Khadiza,<br>
+                If I had to choose again,<br>
+                I would still choose you.<br>
+                In every lifetime. ❤️
+            </p>
+            <div style="font-size:35px;margin-top:15px">
+                🧸🌹💗
+            </div>
+        </div>
+
+        <div class="love-divider">♡ ✿ ♡</div>
+
+        <h2 class="section-title">One Question, Darling...</h2>
+
+        <p class="letter">
+            Can I have another chance to make you smile?
+            <br>
+            I miss your smile, your laughter and our happiness.
+        </p>
+
+        <button class="love-btn" onclick="forgiveMe()">
+            SEND ME A LITTLE LOVE ❤️
+        </button>
+
+        <div class="final-message" id="finalMessage">
+            <h2>Thank You, My Princess!</h2>
+            <p>
+                I don't expect you to forget everything instantly.
+                I just hope we can talk, understand each other
+                and move forward together.
+                <br><br>
+                I love you more than yesterday,
+                and I'll keep choosing you tomorrow. ❤️
+            </p>
+            <div style="font-size:50px;margin-top:20px">
+                🥹💞
+            </div>
+        </div>
+
+    </div>
+
+    <div class="signature">
+        Forever & Always,<br>
+        Rayen ❤️
+    </div>
+
+    <div class="footer">
+        MADE WITH ALL MY LOVE <span>♥</span> FOR KHADIZA
+    </div>
+
+</main>
+
+<script>
+function openLetter() {
+    const letter = document.getElementById("hiddenLetter");
+    const envelope = document.getElementById("envelope");
+
+    letter.style.display = "block";
+    envelope.innerHTML = "💖";
+
+    letter.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+    burstHearts();
+}
+
+function forgiveMe() {
+    const message = document.getElementById("finalMessage");
+    message.style.display = "block";
+
+    message.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+
+    burstHearts();
+}
+
+function createHeart() {
+    const p = document.createElement("div");
+    p.className = "particle";
+
+    const icons = ["♡", "💕", "🌸", "💗", "✨", "❤️"];
+    p.innerHTML = icons[Math.floor(Math.random() * icons.length)];
+
+    p.style.left = Math.random() * 100 + "vw";
+    p.style.fontSize = (15 + Math.random() * 23) + "px";
+    p.style.animationDuration = (5 + Math.random() * 6) + "s";
+
+    document.getElementById("particles").appendChild(p);
+
+    setTimeout(() => p.remove(), 11000);
+}
+
+function burstHearts() {
+    for (let i = 0; i < 30; i++) {
+        setTimeout(createHeart, i * 80);
+    }
+}
+
+setInterval(createHeart, 650);
+</script>
+
+</body>
+</html>
